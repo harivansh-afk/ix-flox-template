@@ -8,7 +8,7 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
-    flox.url = "github:flox/flox/v1.14.1";
+    flox.url = "github:flox/flox/f07fb2e01790197708603f2c21340bf5330d1efe";
   };
 
   outputs = { self, nixpkgs, flox }: {
